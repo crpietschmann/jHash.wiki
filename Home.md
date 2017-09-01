@@ -22,4 +22,4 @@ jHash provides a cross-browser API for easily handling the HTML5 "hashchange" ev
 
 Here are some full code examples that use jHash in real world solutions.
 
-- Using jHash and Knockout.js for Single Page Application - Email Sample
+- [Using jHash and Knockout.js for Single Page Application - Email Sample](wiki/Using-jHash-and-Knockout.js-for-Single-Page-App)
