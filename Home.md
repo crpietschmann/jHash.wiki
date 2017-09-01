@@ -2,7 +2,7 @@
 
 jHash has API's for easily working with the browsers "location.hash" and getting notified when that value changes. In addition to this notification, jHash also provides the ability to define a "root" hash value along with client-side "querystring" values specified directly in the "location.hash" value.
 
-- Using Hash "root" Values
+- [Using Hash "root" Values]()
 
 - Using Hash "querystring" Values
 
