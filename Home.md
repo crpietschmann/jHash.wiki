@@ -16,7 +16,7 @@ New in v2.0 jHash provides API's for easily defining Route patterns and adding c
 
 jHash provides a cross-browser API for easily handling the HTML5 "hashchange" event. It even works in older browsers that do not natively support a "hashchange" or "onhashchange" event.
 
-- Adding Hash Change Notification Callback / Event Handler
+- [Adding Hash Change Notification Callback / Event Handler](wiki/Adding-Hash-Change-Notification-Callback---Event-Handler)
 
 ## Code Examples
 
