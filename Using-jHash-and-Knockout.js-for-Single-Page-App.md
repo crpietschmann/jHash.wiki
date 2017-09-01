@@ -2,6 +2,7 @@
 
 This code sample demonstrates using jHash and Knockout.js together to build a simple Email UI. This example was created by modifying the Knockout.js Single Page Application Tutorial to use jHash for the routing.
 
+![](https://github.com/crpietschmann/jHash/blob/master/images/jhash-knockout-spa-screenshot.png?raw=true)
 
 ## JavaScript
 
