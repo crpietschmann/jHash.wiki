@@ -4,7 +4,7 @@ jHash has API's for easily working with the browsers "location.hash" and getting
 
 - [Using Hash "root" Values](wiki/Using-Hash-%22root%22-Values)
 
-- Using Hash "querystring" Values
+- [Using Hash "querystring" Values](wiki/Using-Hash-%22querystring%22-Values)
 
 ## Routes
 
