@@ -10,7 +10,7 @@ jHash has API's for easily working with the browsers "location.hash" and getting
 
 New in v2.0 jHash provides API's for easily defining Route patterns and adding callback methods that will get executed when the "location.hash" changes to a value that matches the specified Route pattern.
 
-- Using jHash Routes
+- [Using jHash Routes](wiki/Using-jHash-Routes)
 
 ## Hash Change Notification
 
